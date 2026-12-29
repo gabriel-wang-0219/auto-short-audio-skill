@@ -1,0 +1,17 @@
+{
+  "ai_backend": "agy_5x",
+  "agy_model": "gemini-4-neon-medium",
+  "index_backend": "local_clap",
+  "clap_model": "laion/clap-htsat-unfused",
+  "clap_batch_size": 16,
+  "clap_workers": 8,
+  "unified_drive_letter": "Z:",
+  "enable_bgm_ducking": false,
+  "export_scored_video": false,
+  "export_audio_stems": false,
+  "bgm_vocal_eq_cut_db": -3.5,
+  "bgm_crossfade_sec": 1.5,
+  "bgm_base_vol": 0.28,
+  "sfx_base_vol": 0.85,
+  "archive_retention_days": 3
+}
