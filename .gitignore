@@ -1,0 +1,30 @@
+# 隐私配置与密钥
+config.json
+.env
+*.key
+
+# 媒体与大型二进制文件
+raw_library/
+input_videos/
+output_videos/
+archived_inputs/
+failed_videos/
+_temp_work/
+*.mp4
+*.mov
+*.wav
+*.mp3
+*.flac
+*.aac
+*.npz
+audio_index.json
+sfx_catalog.json
+usage_history.json
+
+# Python / 系统缓存
+venv/
+__pycache__/
+*.pyc
+*.log
+.DS_Store
+Thumbs.db
